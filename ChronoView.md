@@ -1,6 +1,4 @@
 
-# CronoView
-
 ## Página principal
 
 **CronoView** es una aplicación web **SPA** desarrollada en **Vue.js 3** para la gestión y seguimiento del tiempo. Permite a los usuarios:
