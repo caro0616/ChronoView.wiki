@@ -1,4 +1,4 @@
-...# 1. Logo del equipo
+# 1. Logo del equipo
 
 <p align="center">
   <img width="310" height="218" alt="Logo del equipo" src="https://github.com/user-attachments/assets/c9dc7ea2-36cb-4bd0-a968-4915bea9ae91" />
