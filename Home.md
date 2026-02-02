@@ -1,5 +1,5 @@
 
-## <span style="color:#FF69B4;">Página principal </span
+## <span style="color:#FF69B4;">Página principal </span>
 
 **CronoView** es una aplicación web **SPA** desarrollada en **Vue.js 3** para la gestión y seguimiento del tiempo. Permite a los usuarios:
 
