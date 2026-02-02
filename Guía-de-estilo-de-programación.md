@@ -116,8 +116,8 @@ Se utilizará **camelCase** para:
 
 
 
- ⁠js
+` ⁠js`
 
-let totalTimeSpent;
+`let totalTimeSpent;`
 
-function startTimer()
+`function startTimer()`
