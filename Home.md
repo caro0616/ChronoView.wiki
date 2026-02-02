@@ -26,9 +26,9 @@ Su objetivo es ayudar a comprender de forma clara y objetiva en qué se invierte
 ## Enlaces
 
 - [Entregable](https://github.com/caro0616/ChronoView/wiki/Entregable)
-- [Guía de estilo de programación]
-- [Reglas de programación]
-- [Pantallazos]
+- [Guía de estilo de programación](https://github.com/caro0616/ChronoView/wiki/Guía-de-estilo-de-programación)
+- [Reglas de programación](https://github.com/caro0616/ChronoView/wiki/Reglas-de-programación)
+- [Pantallazos](https://github.com/caro0616/ChronoView/wiki/Pantallazo)
 
 ---
 
