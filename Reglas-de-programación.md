@@ -9,7 +9,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 1. Reglas Generales
+##  Reglas Generales
 
 - Todo el código debe mantener una estructura clara y coherente.
 - Se debe utilizar **inglés** para nombres de variables, funciones, componentes y archivos.
@@ -20,7 +20,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 2. Reglas para Rutas (Vue Router)
+##  Reglas para Rutas (Vue Router)
 
 - Toda ruta debe estar asociada a una vista.
 - Las rutas deben definirse únicamente en el archivo de configuración del router.
@@ -34,7 +34,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 3. Reglas para Vistas
+##  Reglas para Vistas
 
 - Toda vista debe definirse como un **Single File Component (SFC)**.
 - Las vistas deben ubicarse exclusivamente en la carpeta `/views`.
@@ -49,7 +49,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 4. Reglas para Componentes
+##  Reglas para Componentes
 
 - Los componentes deben ser reutilizables.
 - Todos los componentes deben ubicarse en la carpeta `/components`.
@@ -66,7 +66,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 5. Reglas para Servicios
+##  Reglas para Servicios
 
 - Toda comunicación con el backend debe realizarse a través de servicios.
 - Los servicios deben ubicarse en la carpeta `/services`.
@@ -78,7 +78,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 6. Reglas para Manejo de Estado
+##  Reglas para Manejo de Estado
 
 - El estado compartido debe centralizarse en el sistema de gestión de estado.
 - No se debe duplicar estado innecesariamente.
@@ -87,7 +87,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 7. Reglas para Variables de Entorno
+##  Reglas para Variables de Entorno
 
 - Toda variable de entorno debe definirse en un archivo `.env`.
 - Los archivos `.env` no deben subirse al repositorio.
@@ -102,7 +102,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 8. Reglas de Tipado y Funciones
+##  Reglas de Tipado y Funciones
 
 - Todos los métodos o funciones deben:
   - Definir claramente sus parámetros
@@ -112,7 +112,7 @@ El objetivo de estas reglas es garantizar una arquitectura clara, un desarrollo 
 
 ---
 
-## 9. Reglas de Git y Colaboración
+##  Reglas de Git y Colaboración
 
 - Todo *commit* debe tener un mensaje claro y descriptivo.
 - No se permite realizar *push* a ramas protegidas.
